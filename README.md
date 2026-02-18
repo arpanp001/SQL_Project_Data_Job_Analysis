@@ -1,14 +1,18 @@
 # Introduction
 
-📊 Dive into the data job market! Focusing on data analyst roles, this project explores 💰 top-paying jobs, 🔥 in-demand skills, and 📈 where high demand meets high salary in data analytics.
+This project analyzes the data analyst job market using SQL to identify top-paying roles, in-demand skills, and the intersection between salary and demand.
 
-🔍 SQL queries? Check them out here: [project_sql folder](/project_sql/)
+🔍 SQL queries? Check them out here: [project_sql folder](/project_sql)
+
+# Project Overview
+
+This project performs exploratory data analysis (EDA) on a real-world job postings dataset using SQL. The objective is to identify salary trends, high-demand skills, and the most valuable skills for aspiring data analysts.
+
+The analysis is performed using PostgreSQL with structured queries involving joins, aggregations, CTEs, filtering, and ordering.
 
 # Background
 
 Driven by a quest to navigate the data analyst job market more effectively, this project was born from a desire to pinpoint top-paid and in-demand skills, streamlining others work to find optimal jobs.
-
-Data hails from my [SQL Course](https://lukebarousse.com/sql). It's packed with insights on job titles, salaries, locations, and essential skills.
 
 ### The questions I wanted to answer through my SQL queries were:
 
@@ -26,6 +30,18 @@ For my deep dive into the data analyst job market, I harnessed the power of seve
 - **PostgreSQL:** The chosen database management system, ideal for handling the job posting data.
 - **Visual Studio Code:** My go-to for database management and executing SQL queries.
 - **Git & GitHub:** Essential for version control and sharing my SQL scripts and analysis, ensuring collaboration and project tracking.
+
+# Dataset Information
+
+The dataset contains job postings for data-related roles including:
+
+- Job titles
+- Company information
+- Salary data
+- Required skills
+- Job location and work type
+
+Note: The full dataset is not included due to GitHub file size limitations.
 
 # The Analysis
 
@@ -62,7 +78,7 @@ Here's the breakdown of the top data analyst jobs in 2023:
 - **Diverse Employers:** Companies like SmartAsset, Meta, and AT&T are among those offering high salaries, showing a broad interest across different industries.
 - **Job Title Variety:** There's a high diversity in job titles, from Data Analyst to Director of Analytics, reflecting varied roles and specializations within data analytics.
 
-![Top Paying Roles](assets/1_top_paying_roles.png)
+![Top Paying Roles](/assets/1_top_paying_roles.png)
 _Bar graph visualizing the salary for the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results_
 
 ### 2. Skills for Top Paying Jobs
@@ -105,7 +121,7 @@ Here's the breakdown of the most demanded skills for the top 10 highest paying d
 - **Tableau** is also highly sought after, with a bold count of 6.
   Other skills like **R**, **Snowflake**, **Pandas**, and **Excel** show varying degrees of demand.
 
-![Top Paying Skills](assets/2_top_paying_roles_skills.png)
+![Top Paying Skills](/assets/2_top_paying_roles_skills.png)
 _Bar graph visualizing the count of skills for the top 10 paying jobs for data analysts; ChatGPT generated this graph from my SQL query results_
 
 ### 3. In-Demand Skills for Data Analysts
@@ -259,3 +275,5 @@ From the analysis, several general insights emerged:
 ### Closing Thoughts
 
 This project enhanced my SQL skills and provided valuable insights into the data analyst job market. The findings from the analysis serve as a guide to prioritizing skill development and job search efforts. Aspiring data analysts can better position themselves in a competitive job market by focusing on high-demand, high-salary skills. This exploration highlights the importance of continuous learning and adaptation to emerging trends in the field of data analytics.
+
+⭐ If you found this project helpful, feel free to connect or provide feedback!
